@@ -1,0 +1,8 @@
+[gd_scene load_steps=3 format=3 uid="uid://dliwvm7w2v4qm"]
+
+[ext_resource type="Script" uid="uid://brl4tdnotxnj2" path="res://Player.gd" id="1_kpjcp"]
+[ext_resource type="PackedScene" uid="uid://c8j874keco442" path="res://Bullet.tscn" id="2_kne1u"]
+
+[node name="Player" type="Node2D"]
+script = ExtResource("1_kpjcp")
+bullet_scene = ExtResource("2_kne1u")
